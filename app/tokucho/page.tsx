@@ -8,6 +8,7 @@ import Counter from "@/components/Counter";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/tokucho" },
   title: {
     absolute: "【騎手・厩務員になるには】馬の学校・馬の高校比較。人気の学校なら",
   },

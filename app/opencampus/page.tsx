@@ -9,6 +9,7 @@ import CTABand from "@/components/CTABand";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/opencampus" },
   title: {
     absolute: "馬の高校のオープンキャンパス・学校見学｜東京駅発｜東関東馬事高等学院",
   },

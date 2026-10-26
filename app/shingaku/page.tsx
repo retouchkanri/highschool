@@ -10,6 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/shingaku" },
   title: {
     absolute: "馬術・乗馬を続け大学馬術部への進学｜大学馬術の大学スポーツ推薦制度なら",
   },

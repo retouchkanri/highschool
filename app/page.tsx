@@ -15,6 +15,7 @@ import { faqs as staticFaqs } from "@/lib/faq";
 import { getSupabasePublicClient, type Post } from "@/lib/supabase";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
   title: {
     absolute: "馬の高校・馬の学校｜乗馬・競走馬を学ぶ 東関東馬事高等学院（公式）",
   },

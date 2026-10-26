@@ -10,6 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/bajutsu" },
   title: {
     absolute: "高校から馬術・乗馬を本格的に学ぶ｜馬術大会に挑戦｜東関東馬事高等学院",
   },

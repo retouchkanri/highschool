@@ -10,6 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/bokujo" },
   title: {
     absolute: "競走馬の牧場で働くには｜高校から牧場就職を目指す｜東関東馬事高等学院",
   },

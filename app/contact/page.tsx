@@ -7,6 +7,7 @@ import ContactForm from "@/components/contact/ContactForm";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: {
     absolute: "お問い合わせ｜入学・学校見学・学費のご相談｜東関東馬事高等学院",
   },

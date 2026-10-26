@@ -6,6 +6,7 @@ import CTABand from "@/components/CTABand";
 import { getSupabasePublicClient, type Post } from "@/lib/supabase";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/news" },
   title: "お知らせ・ニュース",
   description:
     "東関東馬事高等学院（バジガク）からのお知らせ・ニュース一覧です。募集要項の更新や学校からの重要なお知らせをご覧いただけます。",

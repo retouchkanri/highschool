@@ -8,6 +8,7 @@ import Counter from "@/components/Counter";
 import CTABand from "@/components/CTABand";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/jockey" },
   title: {
     absolute: "騎手になるには｜JRA競馬学校・騎手を高校から目指す｜東関東馬事高等学院",
   },

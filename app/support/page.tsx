@@ -10,6 +10,7 @@ import { faqs } from "@/lib/faq";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/support" },
   title: {
     absolute: "不登校から馬の高校へ｜転入学・転校（今すぐ対応）｜東関東馬事高等学院",
   },

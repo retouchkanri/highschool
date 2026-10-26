@@ -10,6 +10,7 @@ import { faqs } from "@/lib/faq";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/boshu" },
   title: {
     absolute: "馬の学校／学費で比較！馬の高校の入学・学費・募集要項｜馬の学校 比較",
   },

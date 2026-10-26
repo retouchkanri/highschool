@@ -19,12 +19,43 @@ const notoSerifJP = Noto_Serif_JP({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title: {
     default: `${site.name}｜馬の学校【高校】千葉県山武市・バジガク`,
     template: `%s｜${site.name}`,
   },
   description: site.description,
+  applicationName: site.name,
   icons: { icon: "/images/favicon.png", shortcut: "/images/favicon.png" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    locale: "ja_JP",
+    siteName: site.name,
+    images: [{ url: "/images/DSC_0028.jpg" }],
+  },
+  twitter: { card: "summary_large_image" },
+};
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "HighSchool",
+  name: site.name,
+  alternateName: site.shortName,
+  url: site.url,
+  logo: `${site.url}/images/logo.png`,
+  description: site.description,
+  telephone: site.tel,
+  faxNumber: site.fax,
+  address: {
+    "@type": "PostalAddress",
+    postalCode: "289-1213",
+    addressRegion: "千葉県",
+    addressLocality: "山武市",
+    streetAddress: "雨坪10番地",
+    addressCountry: "JP",
+  },
+  sameAs: Object.values(site.sns),
 };
 
 export default function RootLayout({
@@ -33,6 +64,10 @@ export default function RootLayout({
   return (
     <html lang="ja">
       <body className={`${notoSansJP.variable} ${notoSerifJP.variable}`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
         <SiteChrome>{children}</SiteChrome>
       </body>
     </html>

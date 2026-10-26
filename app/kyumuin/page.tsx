@@ -10,6 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/kyumuin" },
   title: {
     absolute: "JRA厩務員になるには｜高校からJRA競馬学校を目指す｜東関東馬事高等学院",
   },

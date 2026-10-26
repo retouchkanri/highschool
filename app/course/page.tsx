@@ -9,6 +9,7 @@ import CTABand from "@/components/CTABand";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/course" },
   title: {
     absolute: "学校紹介｜乗馬・JRA厩務員・騎手｜東関東馬事高等学院（通称：バジガク）",
   },

@@ -10,6 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/intaiba" },
   title: {
     absolute: "引退競走馬を学べる高校｜馬の保護・セカンドキャリア｜東関東馬事高等学院",
   },
