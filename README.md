@@ -7,7 +7,7 @@ Next.js 15（App Router）+ Tailwind CSS v4 + framer-motion で構築。
 
 ```bash
 npm install
-npm run dev    # http://localhost:3000
+npm run dev    # http://localhost:3030
 npm run build  # 本番ビルド
 npm start      # 本番サーバー
 ```

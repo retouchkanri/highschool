@@ -80,14 +80,6 @@ export async function verifySessionToken(
   }
 }
 
-/** Checks a submitted email/password pair against the admin credentials in env. */
-export function verifyAdminCredentials(email: string, password: string): boolean {
-  const adminEmail = process.env.ADMIN_EMAIL;
-  const adminPassword = process.env.ADMIN_PASSWORD;
-  if (!adminEmail || !adminPassword) return false;
-  return email === adminEmail && password === adminPassword;
-}
-
 /**
  * Verifies the admin session cookie on an incoming API request.
  * Use at the top of every /api/admin/** route handler as defense-in-depth

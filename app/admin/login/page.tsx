@@ -25,9 +25,9 @@ function LoginForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password }),
       });
-      const data = await res.json();
+      const data: { error?: string } | null = await res.json().catch(() => null);
       if (!res.ok) {
-        setError(data.error ?? "ログインに失敗しました。");
+        setError(data?.error ?? `ログインに失敗しました。（HTTP ${res.status}）`);
         setLoading(false);
         return;
       }

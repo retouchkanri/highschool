@@ -3,8 +3,8 @@ import {
   ADMIN_SESSION_COOKIE,
   ADMIN_SESSION_MAX_AGE,
   createSessionToken,
-  verifyAdminCredentials,
 } from "@/lib/auth";
+import { verifyAdminCredentials } from "@/lib/admin-credentials";
 
 export const runtime = "nodejs";
 
@@ -26,14 +26,25 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  if (!verifyAdminCredentials(email, password)) {
+  let token: string;
+  try {
+    if (!(await verifyAdminCredentials(email, password))) {
+      return NextResponse.json(
+        { error: "メールアドレスまたはパスワードが正しくありません。" },
+        { status: 401 }
+      );
+    }
+    token = await createSessionToken(email);
+  } catch (err) {
+    // Always answer with JSON: an uncaught throw becomes an HTML 500 page,
+    // which the login form can't parse and misreports as a network error.
+    console.error("[admin login]", err);
     return NextResponse.json(
-      { error: "メールアドレスまたはパスワードが正しくありません。" },
-      { status: 401 }
+      { error: "サーバーでエラーが発生しました。時間をおいて再度お試しください。" },
+      { status: 500 }
     );
   }
 
-  const token = await createSessionToken(email);
   const response = NextResponse.json({ ok: true });
   response.cookies.set(ADMIN_SESSION_COOKIE, token, {
     httpOnly: true,
