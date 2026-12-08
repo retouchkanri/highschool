@@ -750,12 +750,12 @@ export default function GaiyoPage() {
               </p>
             </FadeUp>
           </div>
-          <ScaleIn className="overflow-hidden border border-cream-300 shadow-lift">
+          <ScaleIn className="mx-auto w-full max-w-[280px] overflow-hidden border border-cream-300 shadow-lift lg:mx-0 lg:justify-self-end">
             <Image
               src="/g11.JPG"
               alt="東関東馬事高等学院 学校長 野口佳槻"
-              width={800}
-              height={1000}
+              width={560}
+              height={700}
               className="h-auto w-full object-cover"
             />
           </ScaleIn>
@@ -791,22 +791,35 @@ export default function GaiyoPage() {
           title="学校長の著書紹介"
         />
         <FadeUp className="mx-auto mt-10 max-w-4xl border border-cream-300 bg-white p-7 shadow-soft md:p-10">
-          <p className="font-serif text-2xl font-bold text-pine-950 md:text-3xl">
-            人と仕事を動かす直談判力
-          </p>
-          <p className="mt-3 text-sm text-ink-700">著者：野口 佳槻</p>
-          <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
-            馬の学校を立ち上げた経営者が語る、挑戦・決断・人材育成の原点。
-          </p>
-          <a
-            href="https://www.amazon.co.jp/s?k=%E4%BA%BA%E3%81%A8%E4%BB%95%E4%BA%8B%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E7%9B%B4%E8%AB%87%E5%88%A4%E5%8A%9B"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-pine-800 transition hover:text-gold-600"
-          >
-            Amazonで書籍を見る
-            <span aria-hidden>→</span>
-          </a>
+          <div className="grid items-start gap-8 md:grid-cols-[200px_1fr] md:gap-10">
+            <div className="mx-auto w-40 overflow-hidden border border-cream-300 shadow-soft md:mx-0 md:w-full">
+              <Image
+                src="/images/book-jikadanpan.png"
+                alt="人と仕事を動かす直談判力（著者：野口 佳槻）"
+                width={400}
+                height={600}
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <div>
+              <p className="font-serif text-2xl font-bold text-pine-950 md:text-3xl">
+                人と仕事を動かす直談判力
+              </p>
+              <p className="mt-3 text-sm text-ink-700">著者：野口 佳槻</p>
+              <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+                馬の学校を立ち上げた経営者が語る、挑戦・決断・人材育成の原点。
+              </p>
+              <a
+                href="https://www.amazon.co.jp/s?k=%E4%BA%BA%E3%81%A8%E4%BB%95%E4%BA%8B%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E7%9B%B4%E8%AB%87%E5%88%A4%E5%8A%9B"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-pine-800 transition hover:text-gold-600"
+              >
+                Amazonで書籍を見る
+                <span aria-hidden>→</span>
+              </a>
+            </div>
+          </div>
           <p className="mt-8 text-sm leading-8 text-ink-700 md:text-[15px]">
             世間の常識や他人の物差しにとらわれず、自分の可能性を信じて行動すること。前例のないことに挑戦し、人との信頼関係を築きながら、新たな道を切り開いていくこと。
           </p>
