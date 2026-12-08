@@ -10,7 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/intaiba" },
+  alternates: { canonical: "/retired-horses" },
   title: {
     absolute: "引退競走馬を学べる高校｜馬の保護・セカンドキャリア｜東関東馬事高等学院",
   },
@@ -394,7 +394,7 @@ export default function IntaibaPage() {
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4 md:justify-start">
               <Link
-                href="/bajutsu"
+                href="/equestrian"
                 className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-7 py-3.5 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift"
               >
                 馬術競技会への挑戦を見る
@@ -457,7 +457,7 @@ export default function IntaibaPage() {
               本校には全国350件超の馬関連求人ネットワークがあります。在学中のインターンシップで現場との相性を確かめたうえで、自分に合った就職先を選べます。
             </p>
             <Link
-              href="/tokucho#career"
+              href="/features#career"
               className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-gold-300 transition hover:text-gold-400"
             >
               卒業後の進路について詳しく見る
@@ -479,7 +479,7 @@ export default function IntaibaPage() {
           <Accordion items={intaibaFaqs} />
           <div className="mt-10 text-center">
             <Link
-              href="/qa"
+              href="/faq"
               className="group inline-flex items-center gap-3 rounded-full border-2 border-pine-800 px-8 py-4 text-sm font-bold text-pine-800 transition hover:bg-pine-800 hover:text-white"
             >
               よくある質問をすべて見る

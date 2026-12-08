@@ -604,7 +604,7 @@ export default function OpenCampusPage() {
           <FadeUp delay={0.1}>
             <p className="mt-10 text-center">
               <Link
-                href="/qa"
+                href="/faq"
                 className="inline-flex items-center gap-2 text-sm font-bold text-pine-800 underline decoration-gold-400 decoration-2 underline-offset-4 transition hover:gap-3"
               >
                 入学・授業・寮生活のQ&Aはこちら

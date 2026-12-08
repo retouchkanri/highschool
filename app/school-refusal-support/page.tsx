@@ -10,7 +10,7 @@ import { faqs } from "@/lib/faq";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/support" },
+  alternates: { canonical: "/school-refusal-support" },
   title: {
     absolute: "不登校から馬の高校へ｜転入学・転校（今すぐ対応）｜東関東馬事高等学院",
   },
@@ -584,7 +584,7 @@ export default function SupportPage() {
         </FadeUp>
         <FadeUp delay={0.15} className="mt-10 text-center">
           <Link
-            href="/qa"
+            href="/faq"
             className="inline-flex items-center gap-2 rounded-full border-2 border-pine-800 px-8 py-3 text-sm font-bold text-pine-800 transition hover:bg-pine-800 hover:text-white"
           >
             よくある質問をすべて見る
@@ -646,11 +646,11 @@ export default function SupportPage() {
             ※出願に費用はかかりません。選考は出願順に随時行い、約1週間で合否をお知らせします（日程・内容は変更になる場合があります）。
             <br className="hidden md:block" />
             くわしくは
-            <Link href="/boshu" className="mx-1 font-bold text-pine-800 underline decoration-gold-500 underline-offset-4 hover:text-pine-600">
+            <Link href="/admissions" className="mx-1 font-bold text-pine-800 underline decoration-gold-500 underline-offset-4 hover:text-pine-600">
               募集要項
             </Link>
             と
-            <Link href="/qa" className="mx-1 font-bold text-pine-800 underline decoration-gold-500 underline-offset-4 hover:text-pine-600">
+            <Link href="/faq" className="mx-1 font-bold text-pine-800 underline decoration-gold-500 underline-offset-4 hover:text-pine-600">
               よくある質問
             </Link>
             をご覧ください。

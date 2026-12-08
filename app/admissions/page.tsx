@@ -10,7 +10,7 @@ import { faqs } from "@/lib/faq";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/boshu" },
+  alternates: { canonical: "/admissions" },
   title: {
     absolute: "馬の学校／学費で比較！馬の高校の入学・学費・募集要項｜馬の学校 比較",
   },
@@ -717,7 +717,7 @@ export default function BoshuPage() {
         </FadeUp>
         <FadeUp delay={0.1} className="mt-10 text-center">
           <Link
-            href="/qa"
+            href="/faq"
             className="inline-flex items-center gap-2 rounded-full border-2 border-pine-800 px-8 py-3.5 text-sm font-bold text-pine-800 transition hover:bg-pine-800 hover:text-white"
           >
             よくある質問をすべて見る

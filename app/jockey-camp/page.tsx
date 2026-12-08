@@ -9,7 +9,7 @@ import CTABand from "@/components/CTABand";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/camp" },
+  alternates: { canonical: "/jockey-camp" },
   title: {
     absolute: "中学生から騎手を目指す｜JRA騎手受験の方の事前合宿｜参加者申込受付中",
   },

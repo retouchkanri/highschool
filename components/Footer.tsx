@@ -66,6 +66,15 @@ export default function Footer() {
                 </a>
               ))}
             </div>
+            <div className="mt-6 space-y-1.5 text-[11px] leading-6 text-white/50">
+              <p className="font-bold tracking-wide text-white/70">
+                第一種動物取扱業登録情報
+              </p>
+              <p>
+                登録番号：販売 23-山健福351-8／保管 23-山健福135-4／貸出し
+                23-山健福2137-1／展示 23-山健福2139-1　登録年月日：令和6年1月11日
+              </p>
+            </div>
           </div>
 
           <nav className="grid grid-cols-1 content-start gap-1 text-sm">
@@ -92,22 +101,13 @@ export default function Footer() {
           </nav>
         </div>
 
-        <div className="mt-14 space-y-4 border-t border-white/10 pt-6 text-xs leading-6 text-white/50">
-          <div className="space-y-2">
-            <p className="font-bold tracking-wide text-white/70">
-              第一種動物取扱業登録情報
-            </p>
-            <p>
-              登録番号：販売 23-山健福351-8／保管 23-山健福135-4／貸出し
-              23-山健福2137-1／展示 23-山健福2139-1　登録年月日：令和6年1月11日
-            </p>
-            <p>
-              加盟団体：社団法人日本馬術連盟・東京都馬術連盟・競走馬育成協会・東京都馬主会・神奈川県馬主会・千葉県馬主会ほか
-            </p>
-          </div>
+        <div className="mt-14 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs leading-6 text-white/50 md:flex-row md:items-end md:justify-between md:gap-6">
           <p>
             © {new Date().getFullYear()} 馬の高校 {site.name}（{site.shortName}
             ）
+          </p>
+          <p className="md:text-right">
+            加盟団体：社団法人日本馬術連盟・東京都馬術連盟・競走馬育成協会・東京都馬主会・神奈川県馬主会・千葉県馬主会ほか
           </p>
         </div>
       </div>

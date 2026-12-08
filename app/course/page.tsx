@@ -409,7 +409,7 @@ export default function CoursePage() {
         image="/images/course_001_1-2.jpg"
         en="COURSES"
         title="コース紹介"
-        lead="入学時に、将来を決めていなくても大丈夫。馬と過ごす高校生活の中で、自分の得意なことや、本当にやりたいことを見つけていく。馬術競技への挑戦、競馬業界への就職、騎手への挑戦、大学進学など、一人ひとりの可能性を広げ、自分らしい未来へとつなげていきます。（※騎手希望の場合は、入学1年目より騎手受験特別コースの選択が必須です。）"
+        lead="乗馬も、競走馬も、騎手への夢も。「馬が好き」の先に、3つの道。高校卒業資格を取りながら、夢中をまっすぐ究められるコースをご案内します。"
         crumbs={[{ label: "HOME", href: "/" }, { label: "コース紹介" }]}
       />
 
@@ -419,9 +419,18 @@ export default function CoursePage() {
           en="COURSE COMPARISON"
           align="center"
           title="3つのコースを、ひと目で。"
-          lead="3つのコース比較"
+          lead={
+            <>
+              入学時に、将来を決めていなくても大丈夫。
+              <br />
+              馬と過ごす高校生活の中で、自分の得意なことや、本当にやりたいことを見つけていく。馬術競技への挑戦、競馬業界への就職、騎手への挑戦、大学進学など、一人ひとりの可能性を広げ、自分らしい未来へとつなげていきます。（※騎手希望の場合は、入学1年目より騎手受験特別コースの選択が必須です。）
+            </>
+          }
         />
         <FadeUp delay={0.1} className="mt-12">
+          <p className="mb-5 text-center text-[11px] font-bold tracking-[0.3em] text-gold-600">
+            3つのコース比較
+          </p>
           <div className="overflow-x-auto bg-white shadow-soft">
             <table className="w-full min-w-[860px] border-collapse text-left">
               <thead>
@@ -729,7 +738,7 @@ export default function CoursePage() {
 
         <FadeUp delay={0.15} className="mt-12 text-center">
           <Link
-            href="/kyumuin"
+            href="/stable-staff"
             className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-9 py-4 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift md:text-base"
           >
             競走馬厩務員コースを詳しく見る
@@ -818,7 +827,7 @@ export default function CoursePage() {
                   </span>
                 </Link>
                 <Link
-                  href="/camp"
+                  href="/jockey-camp"
                   className="inline-flex items-center gap-3 rounded-full border-2 border-white/70 px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white/10"
                 >
                   騎手受験事前合宿（中3対象）
@@ -1128,7 +1137,7 @@ export default function CoursePage() {
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4 md:justify-start">
               <Link
-                href="/boshu"
+                href="/admissions"
                 className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-7 py-3.5 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift"
               >
                 募集要項を見る
@@ -1137,7 +1146,7 @@ export default function CoursePage() {
                 </span>
               </Link>
               <Link
-                href="/tokucho"
+                href="/features"
                 className="inline-flex items-center gap-3 rounded-full border-2 border-pine-800 px-7 py-3.5 text-sm font-bold text-pine-800 transition hover:bg-pine-50"
               >
                 本校の特徴を見る

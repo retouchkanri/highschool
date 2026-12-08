@@ -10,7 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/kyumuin" },
+  alternates: { canonical: "/stable-staff" },
   title: {
     absolute: "JRA厩務員になるには｜高校からJRA競馬学校を目指す｜東関東馬事高等学院",
   },
@@ -486,7 +486,7 @@ export default function KyumuinPage() {
           </div>
           <div className="mt-10 text-center">
             <Link
-              href="/boshu"
+              href="/admissions"
               className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-8 py-4 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift"
             >
               募集要項・学費を見る
@@ -572,7 +572,7 @@ export default function KyumuinPage() {
               万一、合格に届かなかった場合も——卒業生たちは育成牧場や地方競馬の厩務員など、競走馬を支える仕事へと進んでいます。
             </p>
             <Link
-              href="/tokucho#career"
+              href="/features#career"
               className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-gold-300 transition hover:text-gold-400"
             >
               卒業後の進路について詳しく見る
@@ -594,7 +594,7 @@ export default function KyumuinPage() {
           <Accordion items={groomFaqs} />
           <div className="mt-10 text-center">
             <Link
-              href="/qa"
+              href="/faq"
               className="group inline-flex items-center gap-3 rounded-full border-2 border-pine-800 px-8 py-4 text-sm font-bold text-pine-800 transition hover:bg-pine-800 hover:text-white"
             >
               よくある質問をすべて見る

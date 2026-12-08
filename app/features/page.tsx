@@ -8,7 +8,7 @@ import Counter from "@/components/Counter";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/tokucho" },
+  alternates: { canonical: "/features" },
   title: {
     absolute: "【騎手・厩務員になるには】馬の学校・馬の高校比較。人気の学校なら",
   },
@@ -405,7 +405,7 @@ export default function TokuchoPage() {
             入学のきっかけは、みんな違っていい。乗馬の経験がなくても、勉強が得意じゃなくても、今までの学校生活がうまくいかなかったとしても。大切なのは、これまでの自分よりも、これから何をやってみたいかという気持ちです。馬と過ごす毎日の中で、新しい仲間と出会い、さまざまな経験を重ねながら、自分の可能性を広げていく。「馬が好き」から始まる新しい高校生活。バジガクで、夢や目標を見つけながら、自分らしく輝ける3年間を過ごしてみませんか。
           </p>
           <Link
-            href="/support"
+            href="/school-refusal-support"
             className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-gold-600 transition hover:text-gold-500"
           >
             不登校からの高校・転入について
@@ -436,7 +436,7 @@ export default function TokuchoPage() {
             <Stagger className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {eightPowers.map((power, i) => (
                 <StaggerItem key={power.title}>
-                  <div className="h-full border border-cream-300 bg-cream-50 p-5 transition duration-300 hover:border-gold-400 hover:shadow-soft">
+                  <div className="h-full border border-cream-300 bg-cream-50 px-3.5 py-5 transition duration-300 hover:border-gold-400 hover:shadow-soft sm:px-4">
                     <p className="text-[10px] font-bold tracking-[0.25em] text-gold-600">
                       {String(i + 1).padStart(2, "0")}
                     </p>
@@ -444,7 +444,7 @@ export default function TokuchoPage() {
                       {power.title}
                     </p>
                     <div className="mt-2 h-[2px] w-8 rule-gold" />
-                    <p className="mt-3 text-[13px] leading-6 text-ink-700">
+                    <p className="mt-3 whitespace-nowrap text-[11px] leading-5 tracking-tight text-ink-700">
                       {power.desc}
                     </p>
                   </div>
@@ -690,7 +690,7 @@ export default function TokuchoPage() {
         <FadeUp delay={0.1} className="mt-12 text-center">
           <div className="flex flex-wrap justify-center gap-4">
             <Link
-              href="/kyumuin"
+              href="/stable-staff"
               className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-7 py-3.5 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift"
             >
               JRA厩務員を目指す方へ

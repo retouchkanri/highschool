@@ -10,7 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/shingaku" },
+  alternates: { canonical: "/higher-education" },
   title: {
     absolute: "馬術・乗馬を続け大学馬術部への進学｜大学馬術の大学スポーツ推薦制度なら",
   },
@@ -499,7 +499,7 @@ export default function ShingakuPage() {
           </FadeUp>
           <FadeUp delay={0.2} className="mt-10 text-center">
             <Link
-              href="/bajutsu"
+              href="/equestrian"
               className="inline-flex items-center gap-2 text-sm font-bold text-gold-300 transition hover:text-gold-400"
             >
               馬術競技会への挑戦について見る
@@ -521,7 +521,7 @@ export default function ShingakuPage() {
           <Accordion items={shingakuFaqs} />
           <div className="mt-10 text-center">
             <Link
-              href="/qa"
+              href="/faq"
               className="group inline-flex items-center gap-3 rounded-full border-2 border-pine-800 px-8 py-4 text-sm font-bold text-pine-800 transition hover:bg-pine-800 hover:text-white"
             >
               よくある質問をすべて見る

@@ -10,7 +10,7 @@ import { faqs as staticFaqs } from "@/lib/faq";
 import { getSupabasePublicClient } from "@/lib/supabase";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/qa" },
+  alternates: { canonical: "/faq" },
   title: {
     absolute: "馬の高校・馬の学校 よくある質問｜学費・寮・乗馬未経験・進路について",
   },

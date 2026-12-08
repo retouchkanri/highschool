@@ -49,19 +49,19 @@ const fallbackNews = [
     date: "2026.07.10",
     cat: "入学関連",
     title: "募集要項・学費のご案内を更新しました",
-    href: "/boshu",
+    href: "/admissions",
   },
   {
     date: "2026.07.05",
     cat: "入学関連",
     title: "高校の転校・転入学は随時受付中。一般高校・他の馬の学校からも即対応",
-    href: "/qa",
+    href: "/faq",
   },
   {
     date: "2026.05.01",
     cat: "入学関連",
     title: "災害等の影響による学費のご相談・救済措置について",
-    href: "/boshu",
+    href: "/admissions",
   },
 ];
 
@@ -275,7 +275,7 @@ const courses = [
     title: "競走馬厩務員コース",
     en: "GROOM",
     desc: "現役競走馬の飼養・馬匹・調教管理を実践で学び、高校3年次にJRA競馬学校 厩務員課程の受験に挑戦できる2年次からの選択コース。",
-    href: "/kyumuin",
+    href: "/stable-staff",
   },
   {
     img: "/images/top_course_003.jpg",
@@ -387,7 +387,7 @@ const events = [
     img: "/images/taiken-2_001_1.jpg",
     title: "夏休み4泊5日バジガク体験合宿",
     desc: "実際に学校での宿泊型体験授業に参加できます",
-    href: "/opencampus#camp",
+    href: "/opencampus#entry",
     tag: "夏季限定",
     meta: [
       { label: "期間", value: "夏休み期間・4泊5日" },
@@ -398,7 +398,7 @@ const events = [
     img: "/images/taiken-3_001_1.jpg",
     title: "中3対象・騎手受験事前合宿",
     desc: "JRA競馬学校 騎手課程受験に向けた特別対策合宿。",
-    href: "/camp",
+    href: "/jockey-camp",
     tag: "中学3年生対象",
     meta: [
       { label: "期間", value: "6泊7日" },
@@ -498,14 +498,14 @@ export default async function HomePage() {
               </dl>
               <div className="mt-8 flex flex-wrap justify-center gap-4 md:justify-start">
                 <Link
-                  href="/tokucho"
+                  href="/features"
                   className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-7 py-3.5 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift"
                 >
                   本校の特徴を見る
                   <span className="transition-transform duration-300 group-hover:translate-x-1.5">→</span>
                 </Link>
                 <Link
-                  href="/gaiyo"
+                  href="/about"
                   className="inline-flex items-center gap-3 rounded-full border-2 border-pine-800 px-7 py-3.5 text-sm font-bold text-pine-800 transition hover:bg-pine-50"
                 >
                   学校概要
@@ -572,7 +572,7 @@ export default async function HomePage() {
         </Stagger>
         <FadeUp delay={0.1} className="mt-12 text-center">
           <Link
-            href="/tokucho"
+            href="/features"
             className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-8 py-4 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift"
           >
             本校の特徴をくわしく見る
@@ -667,7 +667,7 @@ export default async function HomePage() {
               </div>
               <div className="mt-9 flex justify-center md:justify-start">
                 <Link
-                  href="/gaiyo"
+                  href="/about"
                   className="group inline-flex items-center gap-3 rounded-full border-2 border-pine-800 px-7 py-3.5 text-sm font-bold text-pine-800 transition hover:bg-pine-50"
                 >
                   学校概要・沿革を見る
@@ -980,7 +980,7 @@ export default async function HomePage() {
                 </p>
               </div>
               <Link
-                href="/tokucho"
+                href="/features"
                 className="group inline-flex shrink-0 items-center gap-3 rounded-full border-2 border-white/70 px-7 py-3.5 text-sm font-bold text-white transition hover:bg-white/10"
               >
                 メッセージ全文を読む
@@ -1151,7 +1151,7 @@ export default async function HomePage() {
         </FadeUp>
         <FadeUp delay={0.15} className="mt-12 text-center">
           <Link
-            href="/qa"
+            href="/faq"
             className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-8 py-4 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift"
           >
             すべてのQ&Aを見る（AI検索つき）

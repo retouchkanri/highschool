@@ -10,7 +10,7 @@ import Accordion, { type QA } from "@/components/Accordion";
 import { faqs } from "@/lib/faq";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/bokujo" },
+  alternates: { canonical: "/racehorse-farm" },
   title: {
     absolute: "競走馬の牧場で働くには｜高校から牧場就職を目指す｜東関東馬事高等学院",
   },
@@ -524,7 +524,7 @@ export default function BokujoPage() {
           </div>
           <div className="mt-10 text-center">
             <Link
-              href="/boshu"
+              href="/admissions"
               className="group inline-flex items-center gap-3 rounded-full bg-pine-800 px-8 py-4 text-sm font-bold text-white shadow-soft transition hover:bg-pine-700 hover:shadow-lift"
             >
               募集要項・学費を見る
@@ -586,7 +586,7 @@ export default function BokujoPage() {
           </FadeUp>
           <FadeUp delay={0.2} className="mt-10 text-center">
             <Link
-              href="/tokucho#career"
+              href="/features#career"
               className="inline-flex items-center gap-2 text-sm font-bold text-gold-300 transition hover:text-gold-400"
             >
               卒業後の進路について詳しく見る
@@ -608,7 +608,7 @@ export default function BokujoPage() {
           <Accordion items={farmFaqs} />
           <div className="mt-10 text-center">
             <Link
-              href="/qa"
+              href="/faq"
               className="group inline-flex items-center gap-3 rounded-full border-2 border-pine-800 px-8 py-4 text-sm font-bold text-pine-800 transition hover:bg-pine-800 hover:text-white"
             >
               よくある質問をすべて見る

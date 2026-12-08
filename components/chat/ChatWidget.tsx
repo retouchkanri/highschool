@@ -257,7 +257,7 @@ export default function ChatWidget() {
                               お問い合わせフォームへ →
                             </Link>
                             <Link
-                              href="/qa"
+                              href="/faq"
                               className="block text-pine-800 underline underline-offset-2 hover:text-pine-700"
                             >
                               よくある質問ページを見る →

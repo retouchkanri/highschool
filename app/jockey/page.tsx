@@ -613,7 +613,7 @@ export default function JockeyPage() {
                   </p>
                   {r.campLink && (
                     <Link
-                      href="/camp"
+                      href="/jockey-camp"
                       className="group mt-4 inline-flex items-center gap-2 rounded-full border-2 border-pine-800 px-5 py-2 text-xs font-bold text-pine-800 transition hover:bg-pine-800 hover:text-white"
                     >
                       騎手受験事前合宿について
@@ -899,7 +899,7 @@ export default function JockeyPage() {
               </p>
               <div className="mt-8">
                 <Link
-                  href="/boshu"
+                  href="/admissions"
                   className="group inline-flex items-center gap-3 rounded-full bg-sun-500 px-8 py-4 text-sm font-bold text-pine-950 shadow-soft transition hover:shadow-lift"
                 >
                   募集要項・学費を見る

@@ -7,7 +7,7 @@ import CTABand from "@/components/CTABand";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  alternates: { canonical: "/gaiyo" },
+  alternates: { canonical: "/about" },
   title: {
     absolute: "株式会社 馬事学院｜学校概要｜馬の高校 東関東馬事高等学院（バジガク）",
   },
