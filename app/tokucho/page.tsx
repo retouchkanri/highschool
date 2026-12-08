@@ -126,7 +126,7 @@ const studentTypes = [
   },
   {
     title: "乗馬を上達させたい人",
-    desc: "乗馬経験者や他の馬の学校からの転入も歓迎。もっと馬に乗りたい、馬術大会で活躍したいなど、一人ひとりの目標に合わせて挑戦できます。",
+    desc: "乗馬経験者や他の馬の学校からの転入も歓迎。騎乗技術の向上や馬術大会での活躍など、一人ひとりの目標に合わせて挑戦できます。",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className={iconCls} aria-hidden>
         <path d="M7 11V6a2 2 0 014 0v5" />
@@ -138,14 +138,14 @@ const studentTypes = [
 ];
 
 const eightPowers = [
-  { title: "乗る力", desc: "騎乗・馬術・障害飛越・競技" },
-  { title: "扱う力", desc: "馬との接し方・引き馬・馬具装着" },
-  { title: "育てる力", desc: "飼養管理・健康管理・日々のケア" },
-  { title: "見抜く力", desc: "馬の気持ち・体調・変化を読み取る" },
-  { title: "調教する力", desc: "運動・トレーニング・引退馬のリトレーニング" },
-  { title: "働く力", desc: "インターンシップ・牧場・乗馬クラブでの実務" },
-  { title: "生活する力", desc: "全寮制で培う自立・協調・自己管理" },
-  { title: "未来を選ぶ力", desc: "競馬・馬術・就職・大学進学など、自分らしい進路選択" },
+  { title: "乗る力", desc: "騎乗技術・馬術競技・障害飛越・馬場馬術" },
+  { title: "扱う力", desc: "馬との接し方・引き馬・馬具装着・手入れ" },
+  { title: "育てる力", desc: "飼養管理・健康管理・日常管理・馬のケア" },
+  { title: "見抜く力", desc: "馬の気持ちや体調・行動の変化を読み取る" },
+  { title: "調教する力", desc: "馬の運動・調教・引退競走馬の再調教実習" },
+  { title: "仕事する力", desc: "牧場や乗馬クラブでの実習・職業体験活動" },
+  { title: "生活する力", desc: "全寮制で培う自立心・協調性・自己管理力" },
+  { title: "未来を選ぶ力", desc: "競馬・馬術・就職・進学などの進路選択肢" },
 ];
 
 const learnings = [
@@ -402,7 +402,7 @@ export default function TokuchoPage() {
         </Stagger>
         <FadeUp delay={0.1} className="mt-10 text-center">
           <p className="text-sm leading-7 text-ink-700">
-            入学のきっかけは、みんな違っていい。経験がなくても、勉強が得意じゃなくても、今まで学校生活がうまくいかなかったとしても。大切なのは、これから何をやってみたいか。「馬が好き」から始まる高校生活。バジガクで、自分らしい3年間を見つけてみませんか。
+            入学のきっかけは、みんな違っていい。乗馬の経験がなくても、勉強が得意じゃなくても、今までの学校生活がうまくいかなかったとしても。大切なのは、これまでの自分よりも、これから何をやってみたいかという気持ちです。馬と過ごす毎日の中で、新しい仲間と出会い、さまざまな経験を重ねながら、自分の可能性を広げていく。「馬が好き」から始まる新しい高校生活。バジガクで、夢や目標を見つけながら、自分らしく輝ける3年間を過ごしてみませんか。
           </p>
           <Link
             href="/support"
@@ -420,7 +420,7 @@ export default function TokuchoPage() {
           en="LEARNING"
           align="center"
           title="本校での学び"
-          lead="騎乗、馬のお世話、高校授業、実習、資格取得、そして寮生活。馬が真ん中にある、バジガクの学びの中身をご紹介します。"
+          lead="騎乗技術の習得、馬のお世話、高校授業、専門実習、資格取得、そして仲間と過ごす寮生活。馬を中心とした毎日の中で、知識や技術はもちろん、責任感や協調性、人としての成長も育んでいきます。一般的な高校とはひと味違う、バジガクならではの学びをご紹介します。"
         />
 
         {/* 8 powers */}
@@ -433,11 +433,6 @@ export default function TokuchoPage() {
               3年間で身につく「8つの力」
             </p>
             <div className="mx-auto mt-5 h-[2px] w-12 rule-gold" />
-            <p className="mx-auto mt-6 max-w-2xl text-center text-sm leading-8 text-ink-700 md:text-[15px]">
-              「馬に乗れるようになるだけではない。
-              <br className="hidden sm:inline" />
-              馬と過ごす3年間が、社会で生きていく力になる。」
-            </p>
             <Stagger className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {eightPowers.map((power, i) => (
                 <StaggerItem key={power.title}>
@@ -516,24 +511,32 @@ export default function TokuchoPage() {
                 title="入学をご検討の皆さまへ"
               />
               <FadeUp delay={0.15}>
+                <p className="mt-8 font-serif text-xl font-bold leading-relaxed text-sun-400 md:text-2xl">
+                  「好きなこと」が、人生を変えるきっかけになる。
+                </p>
                 <p className="mt-8 text-sm leading-8 text-white/85 md:text-[15px]">
-                  学校長の野口です。バジガクの高校授業は、1日6時間びっしり座学……ではありません。授業は1日2〜3時間に凝縮し、年間を通じても全日制高校より授業時間を大幅にスリム化。その2〜3時間にしっかり集中して学び、残った時間を思う存分「馬」に費やす。それが東関東馬事高等学院ならではの学び方です。
+                  学校長の野口です。勉強が苦手でも、これまでの学校生活がうまくいかなかったとしても、15歳で自分の可能性を決めつけないでほしいと思っています。
                 </p>
                 <p className="mt-4 text-sm leading-8 text-white/85 md:text-[15px]">
-                  中央国際高等学校との連携により、「学校だったら当たり前」「高校だったら常識」という従来の枠にとらわれず、皆さんが最も学びやすいカリキュラムを編成しています。
+                  バジガクでは、中央国際高等学校との連携により、高校授業を1日2〜3時間に凝縮。従来の高校教育の枠にとらわれず、好きな「馬」に思う存分打ち込める環境を整えています。馬と向き合い、仲間と支え合い、昨日までできなかったことができるようになる。その一つひとつの経験が、自信となり、生きていく力へとつながります。
                 </p>
-                <blockquote className="mt-8 border-l-4 border-gold-500 bg-white/5 px-7 py-6">
-                  <p className="font-serif text-xl font-bold text-sun-400 md:text-2xl">
-                    「勉強は最低限！夢は最大限！」
-                  </p>
-                  <p className="mt-3 text-sm leading-7 text-white/75">
-                    このテーマを掲げて、バジガクはこれからも毎年進化し続けます。
-                  </p>
-                </blockquote>
+                <p className="mt-4 text-sm leading-8 text-white/85 md:text-[15px]">
+                  私が願うのは、卒業するときに「この学校に来てよかった」「自分にもできることがあった」と、心から思ってもらえることです。
+                </p>
+                <p className="mt-4 text-sm leading-8 text-white/85 md:text-[15px]">
+                  今はまだ、夢や目標がなくても構いません。「馬が好き」という気持ちから、新しい人生の可能性を見つけてほしいと思います。
+                </p>
+                <p className="mt-4 text-sm leading-8 text-white/85 md:text-[15px]">
+                  人生に一度しかない高校生活を、心から夢中になれる3年間に。
+                  <br />
+                  皆さんの挑戦を、私たちは全力で応援します。
+                </p>
                 <p className="mt-8 text-right text-sm text-white/85">
-                  東関東馬事高等学院 学校長
-                  <span className="ml-3 font-serif text-lg font-bold text-white">
-                    {site.principal}
+                  東関東馬事高等学院
+                  <br />
+                  学校長　
+                  <span className="font-serif text-lg font-bold text-white">
+                    野口 佳槻
                   </span>
                 </p>
               </FadeUp>

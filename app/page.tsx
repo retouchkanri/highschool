@@ -316,9 +316,9 @@ const facilities = [
 
 const staff = [
   {
-    role: "騎乗指導スタッフ",
-    en: "RIDING INSTRUCTOR",
-    desc: "経験や適性に応じたレベル別レッスンを編成。伸び悩む生徒には1対1の個人指導、大会前にはコース走行の特訓も行います。",
+    role: "現場・馬事指導スタッフ",
+    en: "HORSE & RIDING SUPPORT",
+    desc: "騎乗指導や馬の飼養管理、調教など、生徒たちと一緒に馬に向き合う現場スタッフ。日々の活動を共にするからこそ、一人ひとりの個性や小さな変化にも気づき、技術面・精神面の両方から成長をサポートします。",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className={iconCls} aria-hidden>
         <path d="M5 21V4" />
@@ -327,9 +327,9 @@ const staff = [
     ),
   },
   {
-    role: "厩舎・馬匹管理スタッフ",
-    en: "STABLE MANAGEMENT",
-    desc: "馬の体調・飼料・調教管理のプロが、担当馬制度を通じて飼養管理の基本から実践までをじっくり指導します。",
+    role: "事務・学生支援スタッフ",
+    en: "ACADEMIC & LIFE SUPPORT",
+    desc: "高校授業の進捗状況や出欠管理、各種手続きから、体調不良時の病院への送迎まで幅広く対応します。生徒一人ひとりの学習面や生活面に気を配り、保護者とも連携しながら、安心できる学校生活をサポートします。",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className={iconCls} aria-hidden>
         <path d="M12 20s-7-4.6-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.4-9 9-9 9z" />
@@ -337,9 +337,9 @@ const staff = [
     ),
   },
   {
-    role: "進路・寮生活サポート",
-    en: "CAREER & DORM SUPPORT",
-    desc: "JRA・地方競馬の受験対策から牧場・乗馬クラブへの就職まで進路指導を徹底。宿直スタッフが寮生活も見守ります。",
+    role: "食堂・栄養管理スタッフ",
+    en: "FOOD & HEALTH SUPPORT",
+    desc: "生徒たちが毎日元気に、生き生きと活動するために欠かせない食事。栄養バランスや健康面に配慮し、土日祝日を含め、年間365日食事を提供できる体制を整えています。毎日の食事を通じて、生徒たちの成長を支えます。",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className={iconCls} aria-hidden>
         <circle cx="12" cy="12" r="9" />
@@ -473,10 +473,10 @@ export default async function HomePage() {
             />
             <FadeUp delay={0.15}>
               <p className="mt-8 text-sm leading-8 text-ink-700 md:text-[15px]">
-                東関東馬事高等学院の舞台は、千葉県山武市の小学校跡地をリノベーションしたキャンパス。校庭だった場所に馬場が広がり、教室は学生寮に生まれ変わりました。育成馬・競走馬・競技馬・引退馬——たくさんの馬たちに囲まれて、朝から夕方まで「馬が中心」の高校生活を送ります。
+                東関東馬事高等学院（バジガク）は、千葉県山武市の協力のもと、小学校跡地をリノベーションした全寮制の馬の学校です。グラウンドは馬場に、教室は学生寮へと生まれ変わり、馬が中心の高校生活を送ります。
               </p>
               <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
-                馬と向き合う毎日は、楽しさや喜びだけでなく、命を預かる責任や難しさも教えてくれます。仲間と切磋琢磨しながら、あいさつ・礼儀・思いやりといった社会に出るための土台を育み、自信を持って羽ばたいていく。それがバジガクの3年間です。
+                高校卒業資格の取得を目指しながら、乗馬・馬術競技・競走馬の育成や飼養管理を実践的に学びます。命ある馬と向き合い、仲間と切磋琢磨する毎日を通じて、責任感や礼儀、思いやりを育み、自らの夢と未来を切り拓く高校3年間です。
               </p>
               <dl className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
                 {aboutFacts.map((f) => (

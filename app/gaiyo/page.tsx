@@ -115,19 +115,46 @@ const profileRows: { label: string; value: React.ReactNode }[] = [
 const goals: { label: string; text: string }[] = [
   {
     label: "心を育てる",
-    text: "言葉の通じない馬と向き合う毎日を通して、相手を思いやる気持ちと、支えてくれる人への感謝を自然と身につけます。",
+    text: "馬と向き合い、命を預かる毎日を通じて、相手を思いやる心や責任感、支えてくれる人への感謝の気持ちを育みます。",
   },
   {
-    label: "歩幅を大切にする",
-    text: "成長のスピードも得意分野も、一人ひとり違って当たり前。その子の歩幅に寄り添う指導で、持ち味をのびのびと伸ばします。",
+    label: "個性を伸ばす",
+    text: "成長の速度や得意分野は一人ひとり異なります。それぞれの個性や目標を尊重し、自分らしく成長できる教育を実践します。",
   },
   {
-    label: "プロへの土台を築く",
-    text: "馬の知識・騎乗技術・現場での実践力をバランスよく積み上げ、馬業界で長く活躍できる専門性を育てます。",
+    label: "専門性を磨く",
+    text: "馬に関する知識や騎乗技術、飼養管理、現場での実践力を身につけ、馬業界で長く活躍できる人材を育成します。",
   },
   {
     label: "社会で生きる力を養う",
-    text: "全寮制の共同生活のなかで、挨拶や礼儀、時間や約束を守る習慣など、どんな進路にも通じる社会性を磨きます。",
+    text: "全寮制の共同生活を通じて、挨拶や礼儀、自立心や協調性を育み、将来どのような進路にも通じる社会性を養います。",
+  },
+];
+
+const bookPrinciples = [
+  {
+    title: "自分らしく生きる",
+    text: "世間の常識や他人の評価にとらわれず、自分自身の価値観を大切にする。",
+  },
+  {
+    title: "自ら道を切り開く",
+    text: "チャンスを待つのではなく、自ら考え、行動し、新しい可能性をつくる。",
+  },
+  {
+    title: "人と向き合う",
+    text: "自分の想いを伝え、相手の立場を理解し、人との信頼関係を築く。",
+  },
+  {
+    title: "信用と信頼を育てる",
+    text: "人とのつながりを大切にし、関わるすべての人の幸せを考える。",
+  },
+  {
+    title: "変化を恐れない",
+    text: "時代や環境の変化を受け入れ、新たな選択肢や可能性を見つける。",
+  },
+  {
+    title: "覚悟を持って挑戦する",
+    text: "失敗を恐れず、自ら決断し、経験を通じて自分自身の才能を育てる。",
   },
 ];
 
@@ -281,17 +308,6 @@ type StaffRow = {
 };
 
 const staffRows: StaffRow[] = [
-  {
-    en: "PRINCIPAL",
-    role: "学校長",
-    name: "野口 佳槻",
-    paragraphs: [
-      "自らも小学時代より乗馬をはじめ、小・中・高と馬とともに青春時代を歩む。大学時代には、名門「日本大学 馬術部」に所属。全日本学生や数々の馬術大会で活躍。卒業後は、引退競走馬を支え、乗馬クラブなどを経営。平成21年の設立以来、現在の「馬の学校」づくりの先頭に立ち続けてきた学校長。",
-      "高校卒業に必要な学習は効率よく取り組み、馬と向き合い、経験する時間はできるだけ多く。教室の中だけではなく、馬と過ごす毎日そのものを学びに変えていく——バジガクならではの教育の考え方が、この言葉に込められています。",
-    ],
-    quote: "「勉強は最低限！夢は最大限！」",
-    link: { href: "/tokucho", label: "学校長が語るバジガクの特長を見る" },
-  },
   {
     en: "TEACHERS",
     role: "教員（職員）",
@@ -462,27 +478,39 @@ export default function GaiyoPage() {
               }
             />
             <FadeUp delay={0.1}>
+              <div className="mt-8 space-y-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+                <p>馬を育てることを通じて、人も成長する。</p>
+                <p>
+                  好きなことに夢中になることで、自分の可能性を広げていく。私たちは、馬と共に過ごす日々の中に、教育の原点があると考えています。
+                </p>
+              </div>
               <div className="mt-10 space-y-10">
                 <div>
                   <p className="text-[11px] font-bold tracking-[0.35em] text-gold-600">
                     MISSION ── 建学の精神
                   </p>
                   <h3 className="mt-3 font-serif text-lg font-bold text-pine-950 md:text-xl">
-                    「共育」— 人が馬を育て、馬が人を育てる。
+                    「共育」― 人が馬を育て、馬が人を育てる。
                   </h3>
                   <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
-                    バジガクが学びの真ん中に置いているのは、「共育」という考え方です。人が馬を育てるのと同じだけ、馬もまた人を育ててくれる。言葉の通じない相手の気持ちをくみ取り、命を預かる責任を引き受ける毎日そのものが、教科書では学べない何よりの授業だと私たちは考えています。
+                    バジガクが教育の中心に置いているのは、「共育」という考え方です。人が馬を育てる一方で、馬もまた人を育ててくれます。言葉の通じない相手の気持ちをくみ取り、命を預かる責任を持ち、信頼関係を築いていく。
+                  </p>
+                  <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+                    その毎日の積み重ねこそが、教科書だけでは学ぶことのできない、かけがえのない授業だと私たちは考えています。
                   </p>
                 </div>
                 <div>
                   <p className="text-[11px] font-bold tracking-[0.35em] text-gold-600">
-                    VISION ── めざす姿
+                    VISION ── 私たちが目指す姿
                   </p>
                   <h3 className="mt-3 font-serif text-lg font-bold text-pine-950 md:text-xl">
-                    馬業界の担い手と、命に向き合える人間性。
+                    馬業界の未来を担う人材と、豊かな人間性の育成。
                   </h3>
                   <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
-                    私たちがめざすのは、馬業界の未来を担う確かな人材を送り出すこと。そしてもうひとつ、どんな道に進んでも通用する、命と真剣に向き合える豊かな人間性を育てることです。馬と暮らす高校3年間で、技術とともに人としての土台を築いていきます。
+                    私たちが目指すのは、馬業界の未来を担う専門性の高い人材を育成すること。そして、どのような道に進んでも、自ら考え、行動し、他者を思いやることのできる人を育てることです。
+                  </p>
+                  <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+                    馬と暮らす高校3年間を通じて、知識や技術だけでなく、社会で生きていくための人間力を育みます。
                   </p>
                 </div>
               </div>
@@ -504,7 +532,7 @@ export default function GaiyoPage() {
               GOALS
             </p>
             <h3 className="mt-3 font-serif text-xl font-bold text-pine-950 md:text-2xl">
-              教育目標
+              4つの教育目標
             </h3>
             <ol className="mt-8 grid gap-6 md:grid-cols-2 md:gap-x-10">
               {goals.map((g, i) => (
@@ -675,6 +703,137 @@ export default function GaiyoPage() {
               </span>
             </a>
           </div>
+        </FadeUp>
+      </Section>
+
+      {/* PRINCIPAL MESSAGE */}
+      <Section id="message" className="bg-white">
+        <div className="grid items-start gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
+          <div>
+            <SectionTitle
+              en="MESSAGE"
+              title={
+                <>
+                  入学をご検討の皆さまへ
+                  <br />
+                  「好きなこと」が、人生を変えるきっかけになる。
+                </>
+              }
+            />
+            <FadeUp delay={0.1}>
+              <div className="mt-8 space-y-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+                <p>
+                  学校長の野口です。勉強が苦手でも、これまでの学校生活がうまくいかなかったとしても、15歳で自分の可能性を決めつけないでほしいと思っています。
+                </p>
+                <p>
+                  バジガクでは、中央国際高等学校との連携により、高校授業を1日2〜3時間に凝縮。従来の高校教育の枠にとらわれず、好きな「馬」に思う存分打ち込める環境を整えています。馬と向き合い、仲間と支え合い、昨日までできなかったことができるようになる。その一つひとつの経験が、自信となり、生きていく力へとつながります。
+                </p>
+                <p>
+                  私が願うのは、卒業するときに「この学校に来てよかった」「自分にもできることがあった」と、心から思ってもらえることです。
+                </p>
+                <p>
+                  今はまだ、夢や目標がなくても構いません。「馬が好き」という気持ちから、新しい人生の可能性を見つけてほしいと思います。
+                </p>
+                <p>
+                  人生に一度しかない高校生活を、心から夢中になれる3年間に。
+                  <br />
+                  皆さんの挑戦を、私たちは全力で応援します。
+                </p>
+              </div>
+              <p className="mt-8 text-right text-sm text-ink-700">
+                東関東馬事高等学院
+                <br />
+                学校長　
+                <span className="font-serif text-lg font-bold text-pine-950">
+                  野口 佳槻
+                </span>
+              </p>
+            </FadeUp>
+          </div>
+          <ScaleIn className="overflow-hidden border border-cream-300 shadow-lift">
+            <Image
+              src="/g11.JPG"
+              alt="東関東馬事高等学院 学校長 野口佳槻"
+              width={800}
+              height={1000}
+              className="h-auto w-full object-cover"
+            />
+          </ScaleIn>
+        </div>
+      </Section>
+
+      {/* FOUNDER'S STORY */}
+      <Section id="founder" className="texture-paper">
+        <SectionTitle
+          en="FOUNDER'S STORY"
+          align="center"
+          title="学校長・野口佳槻の原点"
+          lead="「前例がない。だからこそ、やってみる。」"
+        />
+        <FadeUp className="mx-auto mt-10 max-w-3xl space-y-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+          <p>
+            小学生の頃に出会った乗馬をきっかけに、中学・高校・大学と馬術に打ち込んできた野口佳槻。大学卒業後は経営者の道を選び、馬に関わる仕事を目指す若者たちのために「馬の学校」を設立しました。
+          </p>
+          <p>
+            一般的な教育の常識にとらわれず、好きなことを通じて人が成長できる場所をつくりたい。その想いが、現在のバジガクの教育につながっています。
+          </p>
+          <p>
+            人にも馬にも、それぞれの可能性がある。その可能性を引き出し、新しい未来へとつなげることが、私たちの原点です。
+          </p>
+        </FadeUp>
+      </Section>
+
+      {/* BOOK */}
+      <Section id="book" className="bg-cream-100">
+        <SectionTitle
+          en="BOOK"
+          align="center"
+          title="学校長の著書紹介"
+        />
+        <FadeUp className="mx-auto mt-10 max-w-4xl border border-cream-300 bg-white p-7 shadow-soft md:p-10">
+          <p className="font-serif text-2xl font-bold text-pine-950 md:text-3xl">
+            人と仕事を動かす直談判力
+          </p>
+          <p className="mt-3 text-sm text-ink-700">著者：野口 佳槻</p>
+          <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+            馬の学校を立ち上げた経営者が語る、挑戦・決断・人材育成の原点。
+          </p>
+          <a
+            href="https://www.amazon.co.jp/s?k=%E4%BA%BA%E3%81%A8%E4%BB%95%E4%BA%8B%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99%E7%9B%B4%E8%AB%87%E5%88%A4%E5%8A%9B"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-pine-800 transition hover:text-gold-600"
+          >
+            Amazonで書籍を見る
+            <span aria-hidden>→</span>
+          </a>
+          <p className="mt-8 text-sm leading-8 text-ink-700 md:text-[15px]">
+            世間の常識や他人の物差しにとらわれず、自分の可能性を信じて行動すること。前例のないことに挑戦し、人との信頼関係を築きながら、新たな道を切り開いていくこと。
+          </p>
+          <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+            本書では、学校長・野口佳槻が馬術との出会いから馬の学校を設立するまでの歩み、経営者としての経験、そして人と馬の可能性を信じる教育哲学を綴っています。
+          </p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {bookPrinciples.map((item) => (
+              <div
+                key={item.title}
+                className="border border-cream-300 bg-cream-50 p-5"
+              >
+                <p className="font-serif text-base font-bold text-pine-950">
+                  {item.title}
+                </p>
+                <p className="mt-2 text-[13px] leading-7 text-ink-700">
+                  {item.text}
+                </p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-8 font-serif text-lg font-bold text-pine-950">
+            人と違うことは、かけがえのない個性。
+          </p>
+          <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+            本書に込められた考え方は、バジガクの教育理念にも深くつながっています。一人ひとりが持つ個性を尊重し、好きなことを通じて自信を育て、自らの人生を切り開いていく。馬の技術を教えるだけではなく、これからの人生を自分らしく生きる力を育てること。それが、東関東馬事高等学院の目指す教育です。
+          </p>
         </FadeUp>
       </Section>
 

@@ -58,17 +58,17 @@ const timeline: TimelineItem[] = [
   {
     time: "12:30",
     title: "JR東京駅 八重洲中央口に集合",
-    desc: "八重洲中央口で集合し、キャンパスのある千葉県山武市へ出発します。道中も、気になることがあればどんどん質問してください。",
+    desc: "JR東京駅の八重洲中央口に集合し、無料送迎車で千葉県山武市のキャンパスへ向かいます。移動中も、学校生活や入学についてお気軽にご質問ください。",
   },
   {
     time: "13:50",
-    title: "学校に到着",
-    desc: "お車などで直接来場される方は、13時40分を目安にお越しください。（千葉県山武市雨坪10番地）",
+    title: "学校到着",
+    desc: "バジガクのキャンパスに到着。お車などで直接来校される方は、13時40分を目安にお越しください。（所在地：千葉県山武市雨坪10番地）",
   },
   {
     time: "14:00",
-    title: "施設見学・馬とご対面",
-    desc: "東関東馬事高等学院のキャンパスと学生寮を見学して頂き、厩舎ではバジガクに所属するたくさんの馬たちとご対面です。",
+    title: "施設見学・馬たちとの対面",
+    desc: "校舎・厩舎・学生寮など、実際に学び、生活する施設をご案内します。厩舎では、バジガクで暮らすたくさんの馬たちが皆さんをお迎えします。",
     img: {
       src: "/images/taiken-1_002_1.jpg",
       alt: "オープンキャンパスで馬と対面する参加者",
@@ -77,7 +77,7 @@ const timeline: TimelineItem[] = [
   {
     time: "14:30～",
     title: "乗馬体験・馬のお手入れ体験",
-    desc: "在校生と騎乗馬の紹介のあと、経験レベルに合わせた乗馬体験にチャレンジして頂けます。（まったくの初心者・未経験者でも問題ありません）などのお手入れで馬とのスキンシップも楽しめます。在校生への質問タイムでは、リアルな学校生活を気軽に聞いてみてください。",
+    desc: "在校生や騎乗馬の紹介のあと、一人ひとりの経験や技術レベルに合わせた乗馬体験を行います。まったくの初心者でも安心してご参加いただけます。馬のお手入れやふれあいを楽しみながら、在校生にも普段の学校生活について気軽に質問してみてください。",
     img: {
       src: "/images/taiken-1_002_3-1.jpg",
       alt: "乗馬体験に挑戦する参加者",
@@ -85,16 +85,17 @@ const timeline: TimelineItem[] = [
   },
   {
     time: "16:00～",
-    title: "入学説明・学校内容・授業内容",
-    desc: "入学前に知っておきたいことを、本校の教室で時間をかけて丁寧にご説明します。",
+    title: "学校説明・入学ガイダンス",
+    desc: "本校の教育方針や授業内容、寮生活、卒業後の進路など、入学前に知っておきたい情報を丁寧にご説明します。",
     details: [
-      "高校卒業のしくみ（通信制高校との連携）",
-      "担当馬制度と、日々の馬の管理・お世話",
-      "寮での生活（食事・買い物・休日の過ごし方）",
+      "高校卒業資格取得のしくみ",
+      "高校授業と馬の専門授業",
+      "担当馬制度と日々の飼養管理",
+      "学生寮での生活・食事・休日",
+      "馬術大会への出場・インターンシップ",
       "卒業後の就職・進学サポート",
-      "馬術競技会への出場やインターン研修の機会",
-      "他の馬の学校と比べたバジガクの特徴",
-      "ご本人・保護者の方からの質問タイム",
+      "他の馬の学校との違い・本校の特色",
+      "学費・入学選考・入学手続き",
     ],
     img: {
       src: "/images/taiken-1_002_2-1.jpg",
@@ -103,19 +104,22 @@ const timeline: TimelineItem[] = [
   },
   {
     time: "17:50",
-    title: "質問会・個別相談ののち終了",
-    desc: "1日を過ごして生まれた疑問や不安に、スタッフが個別にお答えします。お車で来場されている方は、現地解散となります。",
-  },
-  {
-    title: "ＪＲ千葉・東京方面への電車利用の方は",
-    desc: "JR八街駅までお送りします。JR八街駅から特急しおさい号に乗車し、直通でＪＲ千葉駅・ＪＲ東京駅に向かえます。（ＪＲ東京駅到着19時29分）※地下ホームに到着するため、新幹線のりばまでは、少し距離があり時間がかかります。新幹線等の予約をされる場合は、２０時発以降のＪＲ東京駅発の予約がお薦めです。",
+    title: "質問会・個別相談・終了",
+    desc: "一日を通じて感じた疑問や不安について、スタッフが個別にお答えします。学習面や生活面でのご心配についても、お気軽にご相談ください。（お車で来校された方は、現地解散となります。）",
   },
 ];
 
+const returnInfoRows = [
+  { label: "お帰りの送迎先", value: "JR八街駅" },
+  { label: "利用列車", value: "特急しおさい号" },
+  { label: "東京駅到着目安", value: "19:29" },
+  { label: "新幹線の予約目安", value: "東京駅20:00以降の出発便" },
+];
+
 const openDays = [
-  { month: "8", day: "22", dow: "土" },
-  { month: "9", day: "2", dow: "水" },
-  { month: "10", day: "17", dow: "土" },
+  { year: "令和9年", month: "1", day: "9", dow: "土曜日" },
+  { year: "令和9年", month: "1", day: "24", dow: "日曜日" },
+  { year: "令和9年", month: "2", day: "7", dow: "日曜日" },
 ];
 
 type ParentPoint = {
@@ -307,7 +311,7 @@ export default function OpenCampusPage() {
           en="PROGRAM"
           align="center"
           title="当日のプログラム・1日の流れ"
-          lead="東京駅集合から校舎・寮の見学、乗馬体験、帰りの送迎まで。参加当日のタイムスケジュールをご紹介します。"
+          lead="東京駅からの無料送迎、校舎・学生寮の見学、乗馬体験、入学説明まで。馬と共に過ごす高校生活を実際に体感できる、オープンキャンパスの一日をご紹介します。"
         />
         <div className="mx-auto mt-14 max-w-4xl">
           <ol className="relative space-y-12 border-l-2 border-gold-400/60 pl-8 md:space-y-14 md:pl-12">
@@ -369,6 +373,48 @@ export default function OpenCampusPage() {
             ))}
           </ol>
         </div>
+
+        <FadeUp delay={0.1} className="mx-auto mt-14 max-w-4xl">
+          <div className="border border-cream-300 bg-white p-6 shadow-soft md:p-8">
+            <p className="text-[11px] font-bold tracking-[0.35em] text-gold-600">
+              RETURN INFORMATION
+            </p>
+            <h3 className="mt-3 font-serif text-xl font-bold text-pine-950 md:text-2xl">
+              お帰りの送迎・交通のご案内
+            </h3>
+            <p className="mt-4 text-sm leading-8 text-ink-700 md:text-[15px]">
+              JR千葉駅・東京駅方面へお帰りの方は、JR八街駅まで無料でお送りします。JR八街駅からは、特急「しおさい号」を利用して、千葉駅・東京駅まで乗り換えなしでお帰りいただけます。
+            </p>
+            <div className="mt-6 overflow-x-auto border border-cream-300">
+              <table className="w-full min-w-[420px] text-left">
+                <tbody>
+                  {returnInfoRows.map((row, i) => (
+                    <tr
+                      key={row.label}
+                      className={i > 0 ? "border-t border-cream-300" : ""}
+                    >
+                      <th
+                        scope="row"
+                        className="w-44 whitespace-nowrap bg-pine-50 px-5 py-4 font-serif text-sm font-bold text-pine-900"
+                      >
+                        {row.label}
+                      </th>
+                      <td className="px-5 py-4 text-sm text-ink-700">{row.value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <ul className="mt-4 space-y-1.5 text-xs leading-6 text-ink-500">
+              <li>
+                ※東京駅では地下ホームに到着するため、新幹線乗り場までの移動に時間がかかります。余裕を持ったご予約をおすすめします。
+              </li>
+              <li>
+                ※列車の時刻はご提示いただいた内容に基づいています。ご参加日やダイヤ改正により異なる場合がありますので、事前にご確認ください。
+              </li>
+            </ul>
+          </div>
+        </FadeUp>
       </Section>
 
       {/* UPCOMING DATES */}
@@ -376,24 +422,28 @@ export default function OpenCampusPage() {
         <SectionTitle
           en="UPCOMING DATES"
           align="center"
-          title="令和8年度 開催スケジュール"
-          lead="次回の学校見学＆オープンキャンパスの開催日です。いずれも完全予約制・JR東京駅からの無料送迎付き。まずはご都合のよい日をお選びください。"
+          title={
+            <>
+              令和8年度 学校見学
+              <br />
+              オープンキャンパス 最終開催日程
+            </>
+          }
+          lead="令和9年4月入学に向けた、今年度最後の学校見学・オープンキャンパスです。すべて完全予約制で、JR東京駅からの無料送迎もご利用いただけます。現在中学2年生以下の方など、令和10年4月以降の入学をご検討されている方もご参加いただけます。"
         />
         <Stagger className="mx-auto mt-14 grid max-w-5xl gap-6 md:grid-cols-3">
           {openDays.map((d) => (
             <StaggerItem key={`${d.month}-${d.day}`} className="h-full">
               <div className="flex h-full flex-col items-center border border-cream-300 bg-cream-100 p-8 text-center shadow-soft transition duration-300 hover:-translate-y-1.5 hover:shadow-lift">
                 <p className="text-[11px] font-bold tracking-[0.35em] text-gold-600">
-                  令和8年度
+                  {d.year}
                 </p>
                 <p className="mt-3 font-serif font-bold leading-none text-pine-950">
                   <span className="text-4xl md:text-5xl">{d.month}</span>
                   <span className="mx-0.5 text-xl text-gold-600">/</span>
                   <span className="text-4xl md:text-5xl">{d.day}</span>
-                  <span className="ml-2 inline-flex h-8 w-8 items-center justify-center rounded-full bg-pine-800 align-middle text-sm text-white">
-                    {d.dow}
-                  </span>
                 </p>
+                <p className="mt-3 text-sm font-bold text-pine-800">{d.dow}</p>
                 <h3 className="mt-5 font-serif text-base font-bold text-pine-950">
                   学校見学＆オープンキャンパス
                 </h3>
@@ -412,9 +462,15 @@ export default function OpenCampusPage() {
             </StaggerItem>
           ))}
         </Stagger>
-        <FadeUp>
-          <p className="mt-10 text-center text-xs leading-6 text-ink-500">
-            ※日程は変更となる場合があります。最新の開催日はお申込みフォームまたはお電話でご確認ください。
+        <FadeUp className="mx-auto mt-10 max-w-3xl border border-gold-500/40 bg-cream-50 p-6 text-center shadow-soft md:p-8">
+          <p className="font-serif text-lg font-bold text-pine-950">
+            早めの学校見学も歓迎しています！
+          </p>
+          <p className="mt-4 text-sm leading-8 text-ink-700">
+            令和9年4月入学をご希望の方はもちろん、現在中学1・2年生の方や、将来的に馬に関わる進路を考えている方も大歓迎です。実際に馬とふれあい、在校生の姿を見ることで、これからの進路を考えるきっかけにしていただければと思います。
+          </p>
+          <p className="mt-4 text-xs leading-6 text-ink-500">
+            ※上記の日程でご都合が合わない場合や、個別での見学・面談をご希望の場合は、お気軽に事務局までご相談ください。
           </p>
         </FadeUp>
       </Section>
